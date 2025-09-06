@@ -1,0 +1,12 @@
+# Node.js (frontend için)
+node_modules/
+build/
+dist/
+
+# Visual Studio (backend için)
+bin/
+obj/
+.vs/
+
+# Ortak
+.env
